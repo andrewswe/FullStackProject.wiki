@@ -1,3 +1,4 @@
+```text
 {
   entities: {
     travelPlans: {
@@ -23,11 +24,11 @@
         id: 1,
         arrivalDate: 2018-05-25,
         departureDate: 2018-05-26,
-      }
+      },
       2: {
         id: 2,
         arrivalDate: 2018-08-23,
-        departureDate: 2018-08-24,
+        departureDate: 2018-08-24
       }
     }
   },
@@ -36,7 +37,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    chirpForm: ["Chirp body cannot be blank"]
   },
   session: { id: 57 }
 }
+```
