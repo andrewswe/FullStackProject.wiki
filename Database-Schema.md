@@ -16,6 +16,8 @@
 | -----------        | ------------  | --------------------- |
 | host_id            | integer       | not null              | 
 | surfer_id          | integer       | not null              |
+| created_at         | datetime      | not null              |
+| updated_at         | datetime      | not null              | 
 
 
 ## Events
@@ -24,6 +26,8 @@
 | creator_id         | integer       | not null              | 
 | event_description  | text          | not null              | 
 | attendee_id        | integer       | not null, unique      |
+| created_at         | datetime      | not null              |
+| updated_at         | datetime      | not null              | 
 
 
 ## Reviews
@@ -32,4 +36,6 @@
 | host_id            | integer       | not null              | 
 | reviewer_id        | integer       | not null, unique      | 
 | review             | text          | not null              |
+| created_at         | datetime      | not null              |
+| updated_at         | datetime      | not null              | 
  
