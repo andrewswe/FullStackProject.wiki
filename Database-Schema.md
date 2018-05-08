@@ -8,8 +8,17 @@
 | main_img_url       | string        | not null              | 
 | session_token      | string        | not null, unique, ind | 
 | hosting_status     | boolean       | not null              |
+| spot_id            | boolean       | not null              |
 | created_at         | datetime      | not null              |
 | updated_at         | datetime      | not null              |         
+
+## Spots 
+| column name        | data type     | details               | 
+| -----------        | ------------  | --------------------- |
+| host_id            | integer       | not null              | 
+| surfer_id          | integer       | not null              |
+| created_at         | datetime      | not null              |
+| updated_at         | datetime      | not null              | 
 
 ## Bookings 
 | column name        | data type     | details               | 
@@ -18,7 +27,6 @@
 | surfer_id          | integer       | not null              |
 | created_at         | datetime      | not null              |
 | updated_at         | datetime      | not null              | 
-
 
 ## Events
 | column name        | data type     | details               | 
