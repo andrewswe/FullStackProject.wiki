@@ -1,6 +1,6 @@
 # MVP List
 
-### * Spots
+### * Users
   * Users can sign up, sign in, and log out
   * Users can't use a majority of features without logging in 
 
