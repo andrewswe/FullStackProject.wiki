@@ -10,7 +10,7 @@
 * Session Form Container 
   * Session Form
 
-## **Dashboard/Profil**
+## **Dashboard/Profile**
 ***
 * Itinerary Containers
    
